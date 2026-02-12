@@ -9,3 +9,7 @@ function getName(name){
 function getRoll_no(){
     return "rollnumber"
 }
+
+function sale(){
+    return "sale";
+}

@@ -6,3 +6,6 @@ function getName(name){
     return name;
 }
 
+function getRoll_no(){
+    return "rollnumber"
+}
